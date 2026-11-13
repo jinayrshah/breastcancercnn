@@ -1,13 +1,9 @@
 # HistoScan: Breast Cancer Detection and Classification Using Deep Learning
 
-TY-IT Mini Project (Semester V, 2026-27) · K J Somaiya Institute of Technology
-Team: Harsh Siroya (41), Jinay Shah (77), Diyaan Singhvi (39), Yash Rana (76) · Guide: Dr. Reena Lokare
-
 HistoScan is a web application that classifies H&E-stained breast histopathology images as **benign** or **malignant** with a Convolutional Neural Network. It shows **where** the model looked (Grad-CAM) and can scan a larger tissue region tile by tile to build a malignancy probability map.
 
 ![Analyze page](docs/screenshots/analyze.png)
 
-Demo video: [docs/demo.mp4](docs/demo.mp4) · Viva prep: [docs/VIVA_GUIDE.md](docs/VIVA_GUIDE.md)
 
 ## Results (held-out test set: 2,818 patches from 14 patients never seen in training)
 
